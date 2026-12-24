@@ -376,7 +376,6 @@ latest_posts:
       <div>
         <strong>{{ talk.event | escape }}</strong>{% if talk.location != empty %}, {{ talk.location | escape }}{% endif %}
         {% if talk.title != empty %}<p>{{ talk.title | escape }}</p>{% endif %}
-        <p>{{ talk.authors | escape | replace: 'Zhao, Y.', '<strong>Zhao, Y.</strong>' }}</p>
         {% if talk.note != empty %}<p class="home-activity-note">{{ talk.note | escape }}</p>{% endif %}
         {% if talk.doi != empty %}<p><a href="https://doi.org/{{ talk.doi }}">DOI</a></p>{% endif %}
       </div>
@@ -393,14 +392,12 @@ latest_posts:
         <div>
           <strong>{{ talk.event | escape }}</strong>{% if talk.location != empty %}, {{ talk.location | escape }}{% endif %}
           {% if talk.title != empty %}<p>{{ talk.title | escape }}</p>{% endif %}
-          <p>{{ talk.authors | escape | replace: 'Zhao, Y.', '<strong>Zhao, Y.</strong>' }}</p>
           {% if talk.note != empty %}<p class="home-activity-note">{{ talk.note | escape }}</p>{% endif %}
           {% if talk.doi != empty %}<p><a href="https://doi.org/{{ talk.doi }}">DOI</a></p>{% endif %}
         </div>
       </li>
       {% endfor %}
     </ul>
-    <p class="home-activity-note">* Equal contribution.</p>
   </details>
   {% endif %}
 </section>
